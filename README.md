@@ -2,6 +2,8 @@
 
 ![Python][tech-python] ![pandas][tech-pandas] ![PostgreSQL][tech-postgresql] ![Docker Compose][tech-docker-compose] ![Power BI][tech-power-bi]
 
+**Database integration** ![SQL][tech-sql] ![Psycopg][tech-psycopg]
+
 A small data engineering and Power BI project using UNCTAD merchandise trade data.
 
 **Question:** How did Philippine exports and trade balance perform against Indonesia, Malaysia, Thailand, and Viet Nam from 2015 to 2024?
@@ -176,4 +178,6 @@ Database credentials are initialized on the first start with an empty volume. Ed
 [tech-pandas]: https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white
 [tech-postgresql]: https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white
 [tech-power-bi]: https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square
+[tech-psycopg]: https://img.shields.io/badge/Psycopg-336791?style=flat-square
 [tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
+[tech-sql]: https://img.shields.io/badge/SQL-4479A1?style=flat-square
