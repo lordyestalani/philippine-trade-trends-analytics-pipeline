@@ -1,5 +1,7 @@
 # Philippine Trade Trends
 
+![Python][tech-python] ![pandas][tech-pandas] ![PostgreSQL][tech-postgresql] ![Docker Compose][tech-docker-compose] ![Power BI][tech-power-bi]
+
 A small data engineering and Power BI project using UNCTAD merchandise trade data.
 
 **Question:** How did Philippine exports and trade balance perform against Indonesia, Malaysia, Thailand, and Viet Nam from 2015 to 2024?
@@ -169,3 +171,9 @@ docker compose down
 `stop` stops the container; `start` resumes it. `down` removes the containers and network while preserving the database volume; run `up -d --wait` to recreate them. Avoid `docker compose down -v` unless you intend to delete the database data.
 
 Database credentials are initialized on the first start with an empty volume. Editing them in `.env` later does not change credentials already stored in PostgreSQL.
+
+[tech-docker-compose]: https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white
+[tech-pandas]: https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white
+[tech-postgresql]: https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white
+[tech-power-bi]: https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square
+[tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
