@@ -1,8 +1,6 @@
 # Philippine Trade Trends
 
-![Python][tech-python] ![pandas][tech-pandas] ![PostgreSQL][tech-postgresql] ![Docker Compose][tech-docker-compose] ![Power BI][tech-power-bi]
-
-**Database integration** ![SQL][tech-sql] ![Psycopg][tech-psycopg]
+![Python][tech-python] ![pandas][tech-pandas] ![PostgreSQL][tech-postgresql] ![Docker Compose][tech-docker-compose] ![Power BI][tech-power-bi] ![SQL][tech-sql] ![Psycopg][tech-psycopg]
 
 A small data engineering and Power BI project using UNCTAD merchandise trade data.
 
@@ -30,6 +28,11 @@ Raw UNCTAD CSV -> Python ETL -> PostgreSQL -> Power BI Desktop
 ```
 
 Docker Compose runs PostgreSQL 17 and a one-off Python ETL service. Python 3.12 uses pandas to validate the CSV and Psycopg to load it. PostgreSQL stores its data in a named Docker volume. Power BI Desktop runs on the host computer and imports the reporting view.
+
+## How the stack is used
+
+- **Validate and load.** Python and pandas validate the UNCTAD CSV. Psycopg sends the validated rows to PostgreSQL, where SQL defines the table and reporting view.
+- **Run and report.** Docker Compose runs PostgreSQL and the ETL container. Power BI imports the reporting view for the trade dashboard.
 
 ## Data
 
